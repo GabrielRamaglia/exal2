@@ -1,0 +1,10 @@
+"[dart]": {
+    "editor.formatOnSave": false,
+    "editor.formatOnType": false,
+    "editor.enableSnippets": true,
+    "editor.selectionHighlight": true,
+    "editor.suggestSelection": "recentlyUsed",
+    "editor.tabSize": 2,
+    "editor.insertSpaces": true
+}{
+}
